@@ -14,6 +14,15 @@ app.get("/info", (req, res) => {
   res.send("This is the info endpoint");
 })
 
+
+app.get("/xyz", (req, res) => {
+  res.send("This is the info endpoint");
+})
+
+app.get("/devolper", (req, res) => {
+  res.send("This is the devolper endpoint");
+}
+
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
 })
