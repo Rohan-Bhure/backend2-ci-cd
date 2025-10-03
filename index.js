@@ -10,6 +10,10 @@ app.get("/data", (req, res) => {
   res.json({ name: "John", age: 30, city: "New York" });
 })
 
+app.get("/info", (req, res) => {
+  res.send("This is the info endpoint");
+})
+
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
 })
